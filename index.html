@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Básico -->
+  <title>Vitrine no Ar | Presença Digital Profissional e Moderna</title>
+  <meta name="description" content="Vitrine no Ar: desenvolvimento de sites profissionais, modernos e responsivos para destacar sua marca na internet e facilitar o contato comercial." />
+  <meta name="keywords" content="Vitrine no Ar, criação de sites, presença digital, site profissional, landing page, design responsivo" />
+  <meta name="author" content="Vitrine no Ar" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2563EB" />
+
+  <!-- Open Graph (Compartilhamento no WhatsApp e Redes Sociais) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Vitrine no Ar" />
+  <meta property="og:title" content="Vitrine no Ar | Presença Digital Profissional" />
+  <meta property="og:description" content="Apresente seu negócio com design moderno, credibilidade e navegação rápida em qualquer dispositivo." />
+  <!-- [EDITÁVEL] Após publicar, adicione a URL completa do site e da imagem de compartilhamento -->
+  <!-- <meta property="og:url" content="https://seudominio.com.br/" /> -->
+  <!-- <meta property="og:image" content="https://seudominio.com.br/assets/images/og-cover.jpg" /> -->
+
+  <!-- Favicon em SVG Inline (Carregamento instantâneo) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%232563EB'/%3E%3Cstop offset='100%25' stop-color='%2306B6D4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M18 22L32 44L46 22' stroke='white' stroke-width='5.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
+
+  <!-- Tipografia Moderna (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Folha de Estilo Principal -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Dados Estruturados Básicos (SEO) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Vitrine no Ar",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+55-19-99943-5188",
+        "contactType": "sales",
+        "availableLanguage": "Portuguese"
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <!-- ======================================================================
+       CABEÇALHO E NAVEGAÇÃO
+       ====================================================================== -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Vitrine no Ar - Página inicial">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 6l8 12L20 6" />
+          </svg>
+        </span>
+        <span>Vitrine no Ar</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        <a href="https://wa.me/5519999435188" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp header-cta">
+          Falar no WhatsApp
+        </a>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Abrir menu de navegação"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menu Mobile -->
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Navegação mobile">
+    <a href="#inicio" class="mobile-link">Início</a>
+    <a href="#sobre" class="mobile-link">Sobre</a>
+    <a href="#servicos" class="mobile-link">Serviços</a>
+    <a href="#portfolio" class="mobile-link">Portfólio</a>
+    <a href="#contato" class="mobile-link">Contato</a>
+    <a href="https://wa.me/5519999435188" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+      Conversar no WhatsApp
+    </a>
+  </nav>
+
+  <main>
+    <!-- ====================================================================
+         1. PÁGINA INICIAL (HERO)
+         ==================================================================== -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="eyebrow">Presença Digital &amp; Tecnologia</span>
+          <h1 class="hero-title">
+            Sua marca no ar com <span class="gradient-text">design moderno</span> e foco em resultados.
+          </h1>
+          <p class="hero-description">
+            Na <strong>Vitrine no Ar</strong>, criamos soluções digitais pensadas para valorizar o seu negócio, transmitir credibilidade desde o primeiro acesso e transformar visitantes em contatos comerciais reais.
+          </p>
+          <div class="hero-actions">
+            <a href="https://wa.me/5519999435188" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+              Solicitar orçamento no WhatsApp
+            </a>
+            <a href="#servicos" class="btn btn-outline">Conhecer serviços</a>
+          </div>
+        </div>
+
+        <!-- Elemento visual ilustrativo -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="showcase-card">
+            <div class="browser-bar">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="browser-url">vitrinenorar.com.br</span>
+            </div>
+            <div class="mockup-hero">
+              <span class="mockup-badge">Vitrine Digital</span>
+              <div class="mockup-lines">
+                <div class="line-lg"></div>
+                <div class="line-md"></div>
+              </div>
+            </div>
+            <div class="mockup-grid">
+              <div class="mockup-tile">
+                <div class="mockup-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="5" y="2" width="14" height="20" rx="2" />
+                    <line x1="12" y1="18" x2="12.01" y2="18" />
+                  </svg>
+                </div>
+                <strong>Responsivo</strong>
+                <span>Celular e computador</span>
+              </div>
+              <div class="mockup-tile">
+                <div class="mockup-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                  </svg>
+                </div>
+                <strong>Alta Performance</strong>
+                <span>Carregamento rápido</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. SOBRE A MARCA
+         ==================================================================== -->
+    <section class="section about-section" id="sobre">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <span class="eyebrow">Sobre a marca</span>
+            <h2 class="section-title">Tecnologia e clareza para posicionar o seu negócio.</h2>
+            <p>
+              A <strong>Vitrine no Ar</strong> nasceu com o propósito de oferecer às empresas e profissionais uma presença digital bem estruturada, elegante e objetiva, sem complicações técnicas.
+            </p>
+            <p>
+              [Texto provisório editável: utilize este espaço para apresentar a história da Vitrine no Ar, sua forma de atendimento, missão e o que diferencia o seu trabalho no mercado.]
+            </p>
+            <span class="editable-note">Espaço editável — personalize com a apresentação da sua marca</span>
+          </div>
+
+          <div class="pillars-grid reveal">
+            <div class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                  <path d="M2 17l10 5 10-5" />
+                  <path d="M2 12l10 5 10-5" />
+                </svg>
+              </div>
+              <div>
+                <h3>Design Minimalista e Funcional</h3>
+                <p>Interfaces limpas que valorizam sua mensagem e facilitam a leitura em qualquer tamanho de tela.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+              </div>
+              <div>
+                <h3>Agilidade e Desempenho</h3>
+                <p>Estrutura leve para abrir rapidamente em conexões móveis e proporcionar uma navegação fluida.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                </svg>
+              </div>
+              <div>
+                <h3>Contato Direto e Sem Atritos</h3>
+                <p>Páginas estruturadas com pontos de ação visíveis para conectar o cliente diretamente ao seu WhatsApp.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. SERVIÇOS
+         ==================================================================== -->
+    <section class="section" id="servicos">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Serviços</span>
+          <h2 class="section-title">Soluções pensadas para colocar sua vitrine no ar.</h2>
+          <p class="section-subtitle">
+            [Texto provisório editável: personalize os títulos e descrições abaixo de acordo com os serviços reais oferecidos pela Vitrine no Ar.]
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Serviço 1 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </div>
+            <h3>Sites Institucionais</h3>
+            <p>[Descrição provisória editável: criação de sites completos para apresentar sua empresa, serviços e canais de atendimento com visual profissional.]</p>
+            <ul class="service-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Layout responsivo para celular e PC
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Integração direta com WhatsApp
+              </li>
+            </ul>
+          </article>
+
+          <!-- Serviço 2 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+            </div>
+            <h3>Landing Pages</h3>
+            <p>[Descrição provisória editável: páginas objetivas focadas em destacar um serviço, produto ou campanha específica, facilitando a conversão.]</p>
+            <ul class="service-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Estrutura orientada ao contato
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Carregamento rápido e leve
+              </li>
+            </ul>
+          </article>
+
+          <!-- Serviço 3 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+            </div>
+            <h3>Otimização &amp; Suporte</h3>
+            <p>[Descrição provisória editável: melhorias de desempenho, organização para buscadores (SEO básico) e atualizações contínuas para manter sua página atual.]</p>
+            <ul class="service-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Boas práticas de SEO técnico
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Atendimento ágil e direto
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. PORTFÓLIO (ESPAÇOS EDITÁVEIS — SEM CLIENTES OU PROJETOS FICTÍCIOS)
+         ==================================================================== -->
+    <section class="section portfolio-section" id="portfolio">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Portfólio</span>
+          <h2 class="section-title">Projetos em destaque</h2>
+          <p class="section-subtitle">
+            Espaço reservado para apresentar projetos reais desenvolvidos pela Vitrine no Ar. Substitua os modelos abaixo pelas imagens e descrições dos seus trabalhos.
+          </p>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Projeto 01 (Editável) -->
+          <article class="portfolio-card reveal">
+            <div class="portfolio-thumb">
+              <!-- [EDITÁVEL] Para exibir uma imagem real, remova os dois elementos abaixo e descomente a linha <img>:
+              <img src="assets/images/projeto-01.jpg" alt="Captura de tela do Projeto 01" loading="lazy" /> -->
+              <div class="thumb-placeholder-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <polyline points="21 15 16 10 5 21" />
+                </svg>
+              </div>
+              <span class="thumb-placeholder-label">[Imagem do Projeto 01]</span>
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-tag">[Categoria / Segmento]</span>
+              <h3>[Nome do Projeto 01]</h3>
+              <p>[Descrição provisória editável: descreva o objetivo do projeto, o que foi desenvolvido e os diferenciais entregues.]</p>
+            </div>
+          </article>
+
+          <!-- Projeto 02 (Editável) -->
+          <article class="portfolio-card reveal">
+            <div class="portfolio-thumb">
+              <!-- [EDITÁVEL] Para exibir uma imagem real, remova os dois elementos abaixo e descomente a linha <img>:
+              <img src="assets/images/projeto-02.jpg" alt="Captura de tela do Projeto 02" loading="lazy" /> -->
+              <div class="thumb-placeholder-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <polyline points="21 15 16 10 5 21" />
+                </svg>
+              </div>
+              <span class="thumb-placeholder-label">[Imagem do Projeto 02]</span>
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-tag">[Categoria / Segmento]</span>
+              <h3>[Nome do Projeto 02]</h3>
+              <p>[Descrição provisória editável: descreva o objetivo do projeto, o que foi desenvolvido e os diferenciais entregues.]</p>
+            </div>
+          </article>
+
+          <!-- Projeto 03 (Editável) -->
+          <article class="portfolio-card reveal">
+            <div class="portfolio-thumb">
+              <!-- [EDITÁVEL] Para exibir uma imagem real, remova os dois elementos abaixo e descomente a linha <img>:
+              <img src="assets/images/projeto-03.jpg" alt="Captura de tela do Projeto 03" loading="lazy" /> -->
+              <div class="thumb-placeholder-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <polyline points="21 15 16 10 5 21" />
+                </svg>
+              </div>
+              <span class="thumb-placeholder-label">[Imagem do Projeto 03]</span>
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-tag">[Categoria / Segmento]</span>
+              <h3>[Nome do Projeto 03]</h3>
+              <p>[Descrição provisória editável: descreva o objetivo do projeto, o que foi desenvolvido e os diferenciais entregues.]</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. CONTATO
+         ==================================================================== -->
+    <section class="section" id="contato">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div>
+            <span class="eyebrow">Contato Comercial</span>
+            <h2>Vamos colocar a sua vitrine no ar?</h2>
+            <p>
+              Converse diretamente pelo WhatsApp para tirar dúvidas, apresentar sua ideia e solicitar uma proposta personalizada para o seu projeto.
+            </p>
+            <a href="https://wa.me/5519999435188" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+              Iniciar conversa no WhatsApp
+            </a>
+          </div>
+
+          <div class="contact-info-box">
+            <div class="contact-item">
+              <span class="contact-label">WhatsApp</span>
+              <a href="https://wa.me/5519999435188" target="_blank" rel="noopener noreferrer" class="contact-value">
+                +55 19 99943-5188
+              </a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">E-mail (editável)</span>
+              <span class="contact-placeholder">[Insira aqui seu e-mail comercial]</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Atendimento (editável)</span>
+              <span class="contact-placeholder">[Insira horário de atendimento ou cidade/região]</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       RODAPÉ
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Vitrine no Ar</strong> &copy; <span id="currentYear"></span> — Todos os direitos reservados.
+      </div>
+      <div class="footer-links">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="https://wa.me/5519999435188" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante Direto para WhatsApp -->
+  <a href="https://wa.me/5519999435188" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Conversar pelo WhatsApp com a Vitrine no Ar">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Script Principal -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>

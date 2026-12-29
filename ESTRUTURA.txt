@@ -1,0 +1,15 @@
+VITRINE NO AR
+
+Estrutura do projeto:
+- index.html: página principal
+- css/style.css: estilos e responsividade
+- js/main.js: interações e navegação
+- robots.txt e sitemap.xml: arquivos básicos de SEO
+- assets/images/: coloque aqui imagens reais do portfólio e da marca
+
+Para testar: abra index.html em um navegador.
+Para publicar: envie a pasta inteira vitrine-no-ar para uma hospedagem estática.
+
+Antes de publicar, atualize no sitemap.xml e no robots.txt o domínio de exemplo pelo domínio definitivo.
+Revise os textos marcados como provisórios no HTML. Não há projetos, depoimentos ou clientes fictícios.
+WhatsApp: https://wa.me/5519999435188

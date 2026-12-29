@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# [EDITÁVEL] Substitua pela URL real do seu domínio após publicar
+Sitemap: https://seudominio.com.br/sitemap.xml
