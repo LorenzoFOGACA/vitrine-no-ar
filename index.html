@@ -10,7 +10,7 @@
   <meta name="keywords" content="Vitrine no Ar, criação de sites, presença digital, site profissional, landing page, design responsivo" />
   <meta name="author" content="Vitrine no Ar" />
   <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#2563EB" />
+  <meta name="theme-color" content="#090909" />
 
   <!-- Open Graph (Compartilhamento no WhatsApp e Redes Sociais) -->
   <meta property="og:type" content="website" />
@@ -57,9 +57,7 @@
     <div class="container header-inner">
       <a href="#inicio" class="brand" aria-label="Vitrine no Ar - Página inicial">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4 6l8 12L20 6" />
-          </svg>
+          <img src="assets/images/logo-simbolo.png" alt="" />
         </span>
         <span>Vitrine no Ar</span>
       </a>
@@ -69,7 +67,7 @@
           <li><a href="#inicio">Início</a></li>
           <li><a href="#sobre">Sobre</a></li>
           <li><a href="#servicos">Serviços</a></li>
-          <li><a href="#portfolio">Portfólio</a></li>
+          <li class="portfolio-nav-item"><a class="portfolio-nav-item" href="#portfolio">Portfólio</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
         <a href="https://wa.me/5519999435188" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp header-cta">
@@ -103,7 +101,7 @@
     <a href="#inicio" class="mobile-link">Início</a>
     <a href="#sobre" class="mobile-link">Sobre</a>
     <a href="#servicos" class="mobile-link">Serviços</a>
-    <a href="#portfolio" class="mobile-link">Portfólio</a>
+    <a href="#portfolio" class="mobile-link portfolio-nav-item">Portfólio</a>
     <a href="#contato" class="mobile-link">Contato</a>
     <a href="https://wa.me/5519999435188" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
       Conversar no WhatsApp
@@ -325,7 +323,7 @@
     <!-- ====================================================================
          4. PORTFÓLIO (ESPAÇOS EDITÁVEIS — SEM CLIENTES OU PROJETOS FICTÍCIOS)
          ==================================================================== -->
-    <section class="section portfolio-section" id="portfolio">
+    <section class="section portfolio-section" id="portfolio" hidden>
       <div class="container">
         <div class="section-header centered reveal">
           <span class="eyebrow">Portfólio</span>
@@ -430,12 +428,8 @@
               </a>
             </div>
             <div class="contact-item">
-              <span class="contact-label">E-mail (editável)</span>
-              <span class="contact-placeholder">[Insira aqui seu e-mail comercial]</span>
-            </div>
-            <div class="contact-item">
-              <span class="contact-label">Atendimento (editável)</span>
-              <span class="contact-placeholder">[Insira horário de atendimento ou cidade/região]</span>
+              <span class="contact-label">E-mail</span>
+              <a class="contact-value" href="mailto:vitrinenoarcontato@gmail.com">vitrinenoarcontato@gmail.com</a>
             </div>
           </div>
         </div>
@@ -455,7 +449,7 @@
         <a href="#inicio">Início</a>
         <a href="#sobre">Sobre</a>
         <a href="#servicos">Serviços</a>
-        <a href="#portfolio">Portfólio</a>
+        <a class="portfolio-nav-item" href="#portfolio">Portfólio</a>
         <a href="https://wa.me/5519999435188" target="_blank" rel="noopener noreferrer">WhatsApp</a>
       </div>
     </div>
@@ -471,5 +465,6 @@
 
   <!-- Script Principal -->
   <script src="js/main.js" defer></script>
+  <script type="module" src="js/public-data.js"></script>
 </body>
 </html>
